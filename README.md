@@ -1,0 +1,1 @@
+This Repo is a practical learning repository focused on strengthening DBMS fundamentals and developing hands-on experience with multiple database technologies, including PostgreSQL, MySQL, and MongoDB.
